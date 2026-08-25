@@ -1,6 +1,7 @@
 # Mesh-PI — The tiniest LoRa board for Raspberry Pi
 
 [![Meshtastic compatible](https://img.shields.io/badge/Meshtastic-compatible-67ea94?logo=meshtastic&logoColor=white)](https://meshtastic.org)
+[![Buy it on Lectronz](https://img.shields.io/badge/Buy_it_on-Lectronz-6d3be4)][lectronz-meshpi]
 
 <p align="center">
   <img src="images/MeshPi-enclosure-outdoor.jpg" alt="Mesh-PI node in a 3D-printed enclosure with antenna, deployed outdoors" width="530">
@@ -171,9 +172,10 @@ This design is licensed under a [Creative Commons Attribution-NonCommercial-Shar
 
 ## Lazy building your own?
 
-If I put a batch of these on [Lectronz][lectronz], you'll be able to order one there.
+No need to — **Mesh-PI is available fully assembled and tested** on my [Lectronz store][lectronz-meshpi], built and shipped from France.
 
-[![Available on Lectronz](https://img.shields.io/badge/Available_on-Lectronz-6d3be4)][lectronz]
+<a href="https://lectronz.com/products/mesh-pi" alt="Buy it on Lectronz"><img src="https://lectronz-images.b-cdn.net/static/badges/buy-it-on-lectronz-medium.png" /></a>
+<a href="https://lectronz.com/stores/hallard" alt="I sell on Lectronz"><img src="https://lectronz-images.b-cdn.net/static/badges/i-sell-on-lectronz-medium.png" /></a>
 
 ## Misc
 
@@ -184,7 +186,7 @@ News and other projects on my [blog][blog].
 [reticulum]: https://reticulum.network/
 [radiolib]: https://github.com/jgromes/RadioLib
 [e22]: https://www.cdebyte.com/products/E22-900MM22S
-[lectronz]: https://lectronz.com/stores/hallard
+[lectronz-meshpi]: https://lectronz.com/products/mesh-pi
 [cc-by-nc-sa]: https://creativecommons.org/licenses/by-nc-sa/4.0/
 [cc-badge]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
 [blog]: https://hallard.me
