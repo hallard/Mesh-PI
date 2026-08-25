@@ -172,7 +172,9 @@ This design is licensed under a [Creative Commons Attribution-NonCommercial-Shar
 
 ## Lazy building your own?
 
-No need to — **Mesh-PI is available fully assembled and tested** on my [Lectronz store][lectronz-meshpi], built and shipped from France.
+No need to — **Mesh-PI is available fully assembled and tested** on my [Lectronz store][lectronz-meshpi], built and shipped from France. It's coming to my [Tindie store][tindie] as well.
+
+European customers may prefer ordering on Lectronz, which offers additional payment methods and pricing in Euros.
 
 <a href="https://lectronz.com/products/mesh-pi" alt="Buy it on Lectronz"><img src="https://lectronz-images.b-cdn.net/static/badges/buy-it-on-lectronz-medium.png" /></a>
 <a href="https://lectronz.com/stores/hallard" alt="I sell on Lectronz"><img src="https://lectronz-images.b-cdn.net/static/badges/i-sell-on-lectronz-medium.png" /></a>
@@ -187,6 +189,7 @@ News and other projects on my [blog][blog].
 [radiolib]: https://github.com/jgromes/RadioLib
 [e22]: https://www.cdebyte.com/products/E22-900MM22S
 [lectronz-meshpi]: https://lectronz.com/products/mesh-pi
+[tindie]: https://www.tindie.com/stores/hallard/
 [cc-by-nc-sa]: https://creativecommons.org/licenses/by-nc-sa/4.0/
 [cc-badge]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
 [blog]: https://hallard.me
